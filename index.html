@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculadora - Projeto VSCode</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="calculator" role="application" aria-label="Calculadora">
+    <div class="display">
+      <div id="subDisplay" class="sub-display"></div>
+      <div id="mainDisplay" class="main-display">0</div>
+    </div>
+
+    <div class="buttons">
+      <button class="btn btn-ac" data-action="clear">AC</button>
+      <button class="btn" data-action="back">←</button>
+      <button class="btn" data-action="percent">%</button>
+      <button class="btn btn-op" data-action="operator">/</button>
+
+      <button class="btn" data-action="digit">7</button>
+      <button class="btn" data-action="digit">8</button>
+      <button class="btn" data-action="digit">9</button>
+      <button class="btn btn-op" data-action="operator">*</button>
+
+      <button class="btn" data-action="digit">4</button>
+      <button class="btn" data-action="digit">5</button>
+      <button class="btn" data-action="digit">6</button>
+      <button class="btn btn-op" data-action="operator">-</button>
+
+      <button class="btn" data-action="digit">1</button>
+      <button class="btn" data-action="digit">2</button>
+      <button class="btn" data-action="digit">3</button>
+      <button class="btn btn-op" data-action="operator">+</button>
+
+      <button class="btn" data-action="plusminus">+/-</button>
+      <button class="btn" data-action="digit">0</button>
+      <button class="btn" data-action="decimal">,</button>
+      <button class="btn btn-eq" data-action="equals">=</button>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
