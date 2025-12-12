@@ -35,4 +35,3 @@ Opções para rodar o projeto:
 - .vscode/launch.json (configuração opcional)
 
 Pronto! Abra no VS Code e divirta-se. Se quiser, eu posso adicionar um tema escuro/claro ou salvar histórico das operações.
-"# Calculadora-projeto" 
